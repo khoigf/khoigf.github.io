@@ -173,24 +173,18 @@
             "id": "r-top3-0-2",
             "name": ""
           }
-        ]
-      ]
-    },
-    {
-      "id": "r-top2",
-      "side": "right",
-      "cols": 1,
-      "offsetCols": 1,
-      "cells": [
-        [
-          {
-            "id": "r-top2-0-0",
-            "name": ""
-          }
         ],
         [
           {
-            "id": "r-top2-1-0",
+            "id": "r-top3-1-0",
+            "name": ""
+          },
+          {
+            "id": "r-top3-1-1",
+            "name": ""
+          },
+          {
+            "id": "r-top3-1-2",
             "name": ""
           }
         ]
