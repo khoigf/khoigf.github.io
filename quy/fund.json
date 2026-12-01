@@ -667,7 +667,117 @@
       "month": null,
       "at": "2026-11-24T11:17:19.304Z",
       "by": "khoi_TH"
+    },
+    {
+      "id": "tx_mx4m3k31_4nsrsi",
+      "type": "charge",
+      "memberId": "m_mtnzoxhf_30p3w0",
+      "amount": 100000,
+      "note": "Công nợ tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.453Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k32_n3u5q0",
+      "type": "charge",
+      "memberId": "m_mtnzxeyz_66soqq",
+      "amount": 100000,
+      "note": "Công nợ tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.453Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k32_3zkekp",
+      "type": "charge",
+      "memberId": "m_mtnzxi9y_gd4yrr",
+      "amount": 100000,
+      "note": "Công nợ tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.453Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k32_liyt0l",
+      "type": "charge",
+      "memberId": "m_mto3liat_rum6ie",
+      "amount": 100000,
+      "note": "Công nợ tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.453Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k32_llk8lv",
+      "type": "cover",
+      "memberId": "m_mtnzoxhf_30p3w0",
+      "amount": 100000,
+      "note": "Tự trừ từ số dư — đã đóng tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.454Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k32_te0cvw",
+      "type": "cover",
+      "memberId": "m_mtnzxeyz_66soqq",
+      "amount": 100000,
+      "note": "Tự trừ từ số dư — đã đóng tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.454Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k32_j0zdti",
+      "type": "cover",
+      "memberId": "m_mtnzxi9y_gd4yrr",
+      "amount": 100000,
+      "note": "Tự trừ từ số dư — đã đóng tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.454Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k32_wsmlpf",
+      "type": "cover",
+      "memberId": "m_mto3liat_rum6ie",
+      "amount": 100000,
+      "note": "Tự trừ từ số dư — đã đóng tháng 2026-12",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.454Z",
+      "by": "system"
+    },
+    {
+      "id": "tx_mx4m3k3e_nwiczk",
+      "type": "contribute",
+      "memberId": "m_mtnzxi9y_gd4yrr",
+      "amount": 135000,
+      "note": "Telegram",
+      "month": "2026-12",
+      "at": "2026-12-01T11:26:49.466Z",
+      "by": "Man"
+    },
+    {
+      "id": "tx_mx4m3v3t_hkaah6",
+      "type": "contribute",
+      "memberId": "m_mtnzxi9y_gd4yrr",
+      "amount": 135000,
+      "note": "Telegram",
+      "month": "2026-12",
+      "at": "2026-12-01T11:27:03.737Z",
+      "by": "Man"
+    },
+    {
+      "id": "tx_mx4m427w_5xt8c1",
+      "type": "expense",
+      "memberId": null,
+      "amount": 135000,
+      "note": "nước",
+      "month": null,
+      "at": "2026-12-01T11:27:12.956Z",
+      "by": "Man"
     }
   ],
-  "updatedAt": "2026-11-24T11:17:19.304Z"
+  "updatedAt": "2026-12-01T11:27:12.956Z"
 }
