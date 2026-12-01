@@ -777,7 +777,17 @@
       "month": null,
       "at": "2026-12-01T11:27:12.956Z",
       "by": "Man"
+    },
+    {
+      "id": "tx_mx4mndm2_jlsbmx",
+      "type": "withdraw",
+      "memberId": "m_mtnzxi9y_gd4yrr",
+      "amount": 135000,
+      "note": "",
+      "month": null,
+      "at": "2026-12-01T11:42:14.186Z",
+      "by": "web"
     }
   ],
-  "updatedAt": "2026-12-01T11:27:12.956Z"
+  "updatedAt": "2026-12-01T11:42:14.186Z"
 }
