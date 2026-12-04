@@ -807,7 +807,27 @@
       "month": null,
       "at": "2026-12-04T03:50:56.443Z",
       "by": "web"
+    },
+    {
+      "id": "tx_mx8y7h42_8cf8bz",
+      "type": "contribute",
+      "memberId": "m_mto3liat_rum6ie",
+      "amount": 200000,
+      "note": "Gạo",
+      "month": "2026-12",
+      "at": "2026-12-04T12:16:52.323Z",
+      "by": "web"
+    },
+    {
+      "id": "tx_mx8y7tez_j5n1q3",
+      "type": "expense",
+      "memberId": null,
+      "amount": 200000,
+      "note": "mua gạo",
+      "month": null,
+      "at": "2026-12-04T12:17:08.267Z",
+      "by": "web"
     }
   ],
-  "updatedAt": "2026-12-04T03:50:56.443Z"
+  "updatedAt": "2026-12-04T12:17:08.267Z"
 }
